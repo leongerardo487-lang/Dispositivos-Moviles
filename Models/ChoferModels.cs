@@ -1,3 +1,12 @@
+/* Autor: Edgardo Cardona
+   Empresa: Unimex
+   Fecha: 24-07-26
+   Marca Cambio: Edgardo Cardona 24-07-26
+                 Javier Garcia 24-07-26
+                 Owen Rios 24-07-26
+                 Gerardo Leon 24-07-26
+                 Oscar Jimenez 22-07-26*/
+
 using System.Text.Json.Serialization;
 
 namespace UmverSchoolApp.Models

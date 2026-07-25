@@ -1,3 +1,9 @@
+/* Autor: Oscar Jimenez 
+   Empresa: Unimex
+   Fecha: 23-07-26
+   Marca Cambio: Oscar Jimenez 23-07-26
+                 Edgardo Cardona 24-07-26*/
+
 using Microsoft.Maui.Devices.Sensors;
 using UmverSchoolApp.Models;
 using UmverSchoolApp.Services;
