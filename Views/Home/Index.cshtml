@@ -1,0 +1,22 @@
+@{
+    ViewData["Title"] = "Página principal";
+}
+
+<h1>Página principal de mi aplicación</h1>
+
+<p>Bienvenido, @User.Identity?.Name</p>
+
+@if (!string.IsNullOrWhiteSpace(ViewBag.MensajeLogin as string))
+{
+    <p class="text-success">@ViewBag.MensajeLogin</p>
+}
+
+@if (!string.IsNullOrWhiteSpace(ViewBag.DogImageUrl as string))
+{
+    <div style="margin-top: 20px;">
+        <p>Confirmación visual del ingreso:</p>
+        <img src="@ViewBag.DogImageUrl" alt="Perro aleatorio" style="max-width: 320px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.2);" />
+    </div>
+}
+
+<a asp-controller="Auth" asp-action="Logout">Cerrar sesión</a>
